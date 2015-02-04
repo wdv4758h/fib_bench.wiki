@@ -1,5 +1,8 @@
 LuaJIT 2.0.3 -- Copyright (C) 2005-2014 Mike Pall. http://luajit.org/
 102334155
+
+::
+
 	Command being timed: "luajit src/fib-recursive.lua 40"
 	User time (seconds): 3.09
 	System time (seconds): 0.00
@@ -23,8 +26,12 @@ LuaJIT 2.0.3 -- Copyright (C) 2005-2014 Mike Pall. http://luajit.org/
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 Lua 5.2.3  Copyright (C) 1994-2013 Lua.org, PUC-Rio
 102334155
+
+::
+
 	Command being timed: "lua src/fib-recursive.lua 40"
 	User time (seconds): 42.43
 	System time (seconds): 0.00
@@ -48,8 +55,12 @@ Lua 5.2.3  Copyright (C) 1994-2013 Lua.org, PUC-Rio
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 go version go1.4.1 linux/amd64
 102334155
+
+::
+
 	Command being timed: "go run src/fib-recursive.go 40"
 	User time (seconds): 2.58
 	System time (seconds): 0.08
@@ -73,9 +84,13 @@ go version go1.4.1 linux/amd64
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 nodejs
 v0.10.36
 102334155
+
+::
+
 	Command being timed: "node src/fib-recursive.js 40"
 	User time (seconds): 4.88
 	System time (seconds): 0.00
@@ -99,9 +114,13 @@ v0.10.36
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
 [PyPy 2.4.0 with GCC 4.9.2]
 102334155
+
+::
+
 	Command being timed: "pypy src/fib-recursive.py 40"
 	User time (seconds): 9.36
 	System time (seconds): 0.03
@@ -125,9 +144,13 @@ Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
 [PyPy 2.4.0 with GCC 4.9.2]
 102334155
+
+::
+
 	Command being timed: "python2 src/fib-recursive.py 40"
 	User time (seconds): 12.73
 	System time (seconds): 0.05
@@ -151,8 +174,12 @@ Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 Python 3.5.0a0
 102334155
+
+::
+
 	Command being timed: "python3 src/fib-recursive.py 40"
 	User time (seconds): 87.66
 	System time (seconds): 0.01
@@ -176,8 +203,12 @@ Python 3.5.0a0
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
 ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-linux]
 102334155
+
+::
+
 	Command being timed: "ruby src/fib-recursive.rb 40"
 	User time (seconds): 29.93
 	System time (seconds): 0.07
@@ -201,10 +232,14 @@ ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-linux]
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
-PHP 5.6.5 (cli) (built: Jan 22 2015 18:29:09) 
+
+PHP 5.6.5 (cli) (built: Jan 22 2015 18:29:09)
 Copyright (c) 1997-2014 The PHP Group
 Zend Engine v2.6.0, Copyright (c) 1998-2014 Zend Technologies
 102334155
+
+::
+
 	Command being timed: "php src/fib-recursive.php 40"
 	User time (seconds): 77.39
 	System time (seconds): 0.01
