@@ -1,4 +1,6 @@
-Rust 1.0 alpha (command: rustc -C opt-level=3 -C prefer-dynamic fib-recursive.rs) (result size : 11280 bytes)
+Rust 1.0 alpha
+(command: rustc -C opt-level=3 -C prefer-dynamic fib-recursive.rs)
+(result size : 11280 bytes)
 102334155
 
 ::
