@@ -4,6 +4,8 @@ C
 * (command: clang -O3 fib-recursive.c)
 * (result size : 6920 bytes)
 * 102334155
+* time : 1.17 s
+* memory : 1340 KB
 
 ::
 
@@ -37,6 +39,8 @@ Rust 1.0 alpha
 * (command: rustc -C opt-level=3 -C prefer-dynamic fib-recursive.rs)
 * (result size : 11280 bytes)
 * 102334155
+* time : 1.87
+* memory : 9668 KB
 
 ::
 
@@ -64,8 +68,13 @@ Rust 1.0 alpha
         Page size (bytes): 4096
         Exit status: 0
 
-LuaJIT 2.0.3 -- Copyright (C) 2005-2014 Mike Pall. http://luajit.org/
-102334155
+LuaJIT 2.0.3
+========================================
+
+* -- Copyright (C) 2005-2014 Mike Pall. http://luajit.org/
+* 102334155
+* time : 3.09
+* memory : 2264
 
 ::
 
@@ -93,8 +102,13 @@ LuaJIT 2.0.3 -- Copyright (C) 2005-2014 Mike Pall. http://luajit.org/
 	Page size (bytes): 4096
 	Exit status: 0
 
-Lua 5.2.3  Copyright (C) 1994-2013 Lua.org, PUC-Rio
-102334155
+Lua 5.2.3 
+========================================
+
+* Copyright (C) 1994-2013 Lua.org, PUC-Rio
+* 102334155
+* time : 42.43
+* memory : 2400
 
 ::
 
@@ -122,8 +136,13 @@ Lua 5.2.3  Copyright (C) 1994-2013 Lua.org, PUC-Rio
 	Page size (bytes): 4096
 	Exit status: 0
 
-go version go1.4.1 linux/amd64
-102334155
+Go
+========================================
+
+* version go1.4.1 linux/amd64
+* 102334155
+* time : 2.58
+* memory : 28672
 
 ::
 
@@ -151,9 +170,13 @@ go version go1.4.1 linux/amd64
 	Page size (bytes): 4096
 	Exit status: 0
 
-nodejs
-v0.10.36
-102334155
+NodeJS
+========================================
+
+* v0.10.36
+* 102334155
+* time : 4.88
+* memory : 12104
 
 ::
 
@@ -181,9 +204,14 @@ v0.10.36
 	Page size (bytes): 4096
 	Exit status: 0
 
-Python 2.7.8 (c0eb18eeee519f356759829c40f1e164b396735b, Feb 04 2015, 23:57:04)
-[PyPy 2.5.0 with GCC 4.9.2]
-102334155
+PyPy 2.5
+========================================
+
+* Python 2.7.8 (c0eb18eeee519f356759829c40f1e164b396735b, Feb 04 2015, 23:57:04)
+* [PyPy 2.5.0 with GCC 4.9.2]
+* 102334155
+* time : 7.56
+* memory : 87740
 
 ::
 
@@ -211,9 +239,14 @@ Python 2.7.8 (c0eb18eeee519f356759829c40f1e164b396735b, Feb 04 2015, 23:57:04)
         Page size (bytes): 4096
         Exit status: 0
 
-Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
-[PyPy 2.4.0 with GCC 4.9.2]
-102334155
+PyPy 2.4
+========================================
+
+* Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
+* [PyPy 2.4.0 with GCC 4.9.2]
+* 102334155
+* time : 12.73
+* memory : 72520
 
 ::
 
@@ -242,6 +275,8 @@ Python 2.7.8 (c6ad44ecf5d8, Nov 18 2014, 18:04:31)
 	Exit status: 0
 
 Python 3.5.0a0
+========================================
+
 102334155
 
 ::
@@ -269,6 +304,9 @@ Python 3.5.0a0
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
+Ruby 2.2
+========================================
 
 ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-linux]
 102334155
@@ -298,6 +336,9 @@ ruby 2.2.0p0 (2014-12-25 revision 49005) [x86_64-linux]
 	Signals delivered: 0
 	Page size (bytes): 4096
 	Exit status: 0
+
+PHP 5.6.5
+========================================
 
 PHP 5.6.5 (cli) (built: Jan 22 2015 18:29:09)
 Copyright (c) 1997-2014 The PHP Group
