@@ -1,27 +1,27 @@
 C
 ========================================
 
-* (command: clang -O3 fib-recursive.c)
-* (result size : 6920 bytes)
+* (command: gcc -O3 -flto -s fib-recursive.c)
+* (result size : 5672 bytes)
 * 102334155
-* time : 1.17 s
-* memory : 1340 KB
+* time : 0.65 s
+* memory : 1308 KB
 
 ::
 
-        Command being timed: "./fib-recursive 40"
-        User time (seconds): 1.17
+        Command being timed: "./a.out 40"
+        User time (seconds): 0.65
         System time (seconds): 0.00
         Percent of CPU this job got: 99%
-        Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.17
+        Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.66
         Average shared text size (kbytes): 0
         Average unshared data size (kbytes): 0
         Average stack size (kbytes): 0
         Average total size (kbytes): 0
-        Maximum resident set size (kbytes): 1340
+        Maximum resident set size (kbytes): 1308
         Average resident set size (kbytes): 0
         Major (requiring I/O) page faults: 0
-        Minor (reclaiming a frame) page faults: 61
+        Minor (reclaiming a frame) page faults: 62
         Voluntary context switches: 1
         Involuntary context switches: 4
         Swaps: 0
@@ -37,28 +37,28 @@ Rust 1.0 alpha
 ========================================
 
 * (command: rustc -C opt-level=3 -C prefer-dynamic fib-recursive.rs)
-* (result size : 11280 bytes)
+* (result size : 8642 bytes)
 * 102334155
-* time : 1.87
-* memory : 9668 KB
+* time : 1.85
+* memory : 9736 KB
 
 ::
 
         Command being timed: "./fib-recursive 40"
-        User time (seconds): 1.87
+        User time (seconds): 1.85
         System time (seconds): 0.00
         Percent of CPU this job got: 99%
-        Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.88
+        Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.87
         Average shared text size (kbytes): 0
         Average unshared data size (kbytes): 0
         Average stack size (kbytes): 0
         Average total size (kbytes): 0
-        Maximum resident set size (kbytes): 9668
+        Maximum resident set size (kbytes): 9736
         Average resident set size (kbytes): 0
         Major (requiring I/O) page faults: 0
-        Minor (reclaiming a frame) page faults: 679
+        Minor (reclaiming a frame) page faults: 690
         Voluntary context switches: 1
-        Involuntary context switches: 5
+        Involuntary context switches: 4
         Swaps: 0
         File system inputs: 0
         File system outputs: 0
